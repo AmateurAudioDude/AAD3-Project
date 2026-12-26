@@ -1,5 +1,24 @@
 # AAD3 Project
 
+To fit the firmware into 32KB, it contains these:
+
+* Weak-signal RDS (custom improvements)
+* MPX spectrum view
+* SSB and Narrow FM
+* AM bandwidths up to 17 kHz
+* True peak deviation reading
+* Wider frequency coverage to 327.1 MHz
+* SAM and CW decoding
+* PPM correction in firmware (set by the plugin) (custom addition)
+
+It doesn't contain these: 
+
+* Polar stereo
+* RDS2
+* Quieter noise on AM and SSB turns the volume down when there's no station
+* RTTY and PSK31 decoding
+* FM filters below 56 kHz
+
 [FM-DX-Tuner firmware](https://github.com/AmateurAudioDude/FM-DX-Tuner/tree/aad3-project)  
 [TEFModule plugin](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-TEFModule)  
 [MetricsMonitor plugin](https://github.com/AmateurAudioDude/MetricsMonitor/tree/aad3-project) (MPXInputCard = `"tuner"`)  
