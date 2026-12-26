@@ -19,6 +19,12 @@ It doesn't contain these:
 * RTTY and PSK31 decoding
 * FM filters below 56 kHz
 
+Miscellaneous changes:
+
+* `controlSensitivity` & `lowLevelSensitivity` reduced from `100%` to `80%` - affects auto bandwidth, which now stays wider on weak signals
+* `FM_Set_NoiseBlanker` `1000, 1000` to `1250, 1000, 950`
+* `ConfigSeek.hpp` added, with seek thresholds
+
 Links:
 
 [FM-DX-Tuner firmware](https://github.com/AmateurAudioDude/FM-DX-Tuner/tree/aad3-project)  
