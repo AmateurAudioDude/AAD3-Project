@@ -1,5 +1,9 @@
 # AAD3 Project
 
+Unlocked TEF668X features forked from [PE5PVB](https://github.com/PE5PVB/TEF6686_ESP32) and [kkonradpl](https://github.com/kkonradpl/FM-DX-Tuner).
+
+Personal firmware used by a TEF6687 module with a 32KB microcontroller.
+
 To fit the firmware into 32KB, it contains these:
 
 * Weak-signal RDS (custom improvements)
