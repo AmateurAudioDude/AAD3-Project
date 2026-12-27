@@ -14,13 +14,13 @@ To fit the firmware into 32KB, it contains these:
 * Wider frequency coverage to 327.1 MHz
 * SAM and CW decoding
 * FM filters below 56 kHz
+* Quieter noise on AM and SSB reduces volume when there's no signal
 * PPM correction in firmware (set by the plugin) (custom addition)
 
 It doesn't contain these: 
 
 * Polar stereo
 * RDS2
-* Quieter noise on AM and SSB turns the volume down when there's no station
 * RTTY and PSK31 decoding
 
 Miscellaneous changes:
