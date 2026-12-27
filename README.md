@@ -36,4 +36,4 @@ Links:
 [FM-DX-Tuner firmware (.bin file) (TEF Headless configuration)](https://github.com/AmateurAudioDude/FM-DX-Tuner/tree/aad3-project/TEF-Headless)  
 [TEF Module plugin](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-TEFModule)  
 [MetricsMonitor plugin](https://github.com/AmateurAudioDude/MetricsMonitor/tree/aad3-project) (sampleRate = `192000`, MPXInputCard = `"tuner"`, SpectrumInputCalibration = `-17`)  
-[Spectrum Graph plugin](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-Spectrum-Graph) (>108 MHz compatibility added)  
+[Spectrum Graph plugin](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-Spectrum-Graph) (46-64 MHz & >108 MHz compatibility added)  
