@@ -6,15 +6,16 @@ Personal firmware used by a TEF6687 module with a 32KB microcontroller.
 
 To fit the firmware into 32KB, it contains these:
 
-* Weak-signal RDS (custom improvements)
+* Weak-signal RDS (custom PS/RT improvements)
 * MPX spectrum view
-* SSB and Narrow FM
+* SSB and Narrow FM (custom SSB filter improvements)
 * AM bandwidths up to 17 kHz
 * True peak deviation reading
 * Wider frequency coverage to 327.1 MHz
 * SAM and CW decoding
 * FM filters below 56 kHz
-* Quieter noise on AM and SSB reduces volume when there's no signal
+* Quieting on AM and SSB with no signal
+* Noise blanker control (set by the plugin) (custom addition)
 * PPM correction in firmware (set by the plugin) (custom addition)
 
 It doesn't contain these: 
@@ -26,7 +27,6 @@ It doesn't contain these:
 Miscellaneous changes:
 
 * `controlSensitivity` & `lowLevelSensitivity` reduced from `100%` to `80%` - affects auto bandwidth, which now stays wider on weak signals
-* `FM_Set_NoiseBlanker` `1000, 1000` to `1250, 1000, 950`
 * `ConfigSeek.hpp` added, with seek thresholds
 
 Links:
