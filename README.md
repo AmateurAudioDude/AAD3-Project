@@ -7,7 +7,7 @@ Personal firmware used by a TEF6687 module with a 32KB microcontroller.
 To fit the firmware into 32KB, it contains these:
 
 * Weak-signal RDS (custom PS/RT improvements)
-* MPX spectrum view
+* MPX spectrum view (custom improvements)
 * SSB and Narrow FM (custom SSB filter improvements)
 * AM bandwidths up to 17 kHz
 * True peak deviation reading
