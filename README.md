@@ -46,7 +46,7 @@ Links:
 [FM-DX-Tuner firmware](https://github.com/AmateurAudioDude/FM-DX-Tuner/tree/aad3-project)  
 [FM-DX-Tuner firmware (.zip file)](https://github.com/AmateurAudioDude/FM-DX-Tuner/archive/refs/heads/aad3-project.zip)  
 [FM-DX-Tuner firmware (.bin file) (TEF Headless configuration)](https://github.com/AmateurAudioDude/FM-DX-Tuner/tree/aad3-project/TEF-Headless)  
-[TEF Module plugin](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-TEFModule)  
+[TEF Module plugin (required)](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-TEFModule)  
 
 Admin:
 
