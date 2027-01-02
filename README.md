@@ -2,10 +2,10 @@
 
 Unlocked TEF668X features forked from:
 
-\- [PE5PVB](https://github.com/PE5PVB/TEF6686_ESP32)\
-\- [kkonradpl](https://github.com/kkonradpl/FM-DX-Tuner)
+\- [PE5PVB](https://github.com/PE5PVB/TEF6686_ESP32): TEF6686_ESP32\
+\- [kkonradpl](https://github.com/kkonradpl/FM-DX-Tuner): FM-DX-Tuner
 
-\- [FM-DX Webserver](https://github.com/NoobishSVK/fm-dx-webserver)\
+\- [NoobishSVK](https://github.com/NoobishSVK/fm-dx-webserver): FM-DX Webserver\
 \- [William Greiman](https://github.com/greiman): I2C library used by the firmware\
 \- [DXChat team](https://dxchat-team.fmstream.ru/) (L15): live spectrum from the chip, used for the 600 kHz and 40 kHz spectrum\
 \- [wwek](https://github.com/wwek/tef6686-esp32-idf): port of the DXChat live spectrum that the code here is based on\
