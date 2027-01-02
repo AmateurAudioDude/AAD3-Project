@@ -13,8 +13,7 @@ Unlocked TEF668X features forked from:
 \- [Kārlis Goba](https://github.com/kgoba/ft8_lib) (ft8_lib): FT8 error correction table and message format\
 \- [Terry Gilton](https://github.com/tgilton/ft8-explained) (ft8-explained): FT8 message format
 
-```
-Personal firmware used by a TEF6687 module with a 32KB microcontroller.
+### Personal firmware used by a TEF6687 module with a 32KB microcontroller.
 
 To fit the firmware into 32KB, it contains these:
 
@@ -28,6 +27,7 @@ To fit the firmware into 32KB, it contains these:
 * FM filters below 56 kHz
 * Quieting on AM and SSB with no signal
 * Noise blanker control (set by the plugin) (custom addition)
+* 600 kHz & 40 kHz spectrum with waterfall
 * PPM correction in firmware (set by the plugin) (custom addition)
 
 It doesn't contain these: 
@@ -38,9 +38,8 @@ It doesn't contain these:
 
 Miscellaneous changes:
 
-* controlSensitivity & lowLevelSensitivity reduced from `100%` to `80%` - affects auto bandwidth, which now stays wider on weak signals
-* ConfigSeek.hpp added, with seek thresholds
-```
+* `controlSensitivity` & `lowLevelSensitivity` reduced from `100%` to `80%` - affects auto bandwidth, which now stays wider on weak signals
+* `ConfigSeek.hpp` added, with seek thresholds
 
 Links:
 
