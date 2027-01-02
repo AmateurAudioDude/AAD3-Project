@@ -1,7 +1,19 @@
 # AAD3 Project
 
-Unlocked TEF668X features forked from [PE5PVB](https://github.com/PE5PVB/TEF6686_ESP32) and [kkonradpl](https://github.com/kkonradpl/FM-DX-Tuner).
+Unlocked TEF668X features forked from:
 
+\- [PE5PVB](https://github.com/PE5PVB/TEF6686_ESP32)\
+\- [kkonradpl](https://github.com/kkonradpl/FM-DX-Tuner)
+
+\- [FM-DX Webserver](https://github.com/NoobishSVK/fm-dx-webserver)\
+\- [William Greiman](https://github.com/greiman): I2C library used by the firmware\
+\- [DXChat team](https://dxchat-team.fmstream.ru/) (L15): live spectrum from the chip, used for the 600 kHz and 40 kHz spectrum\
+\- [wwek](https://github.com/wwek/tef6686-esp32-idf): port of the DXChat live spectrum that the code here is based on\
+\- Steven Franke (K9AN), Bill Somerville (G4WJS) and Joe Taylor (K1JT): the FT8 protocol ([WSJT-X](https://wsjt.sourceforge.io/))\
+\- [Kārlis Goba](https://github.com/kgoba/ft8_lib) (ft8_lib): FT8 error correction table and message format\
+\- [Terry Gilton](https://github.com/tgilton/ft8-explained) (ft8-explained): FT8 message format
+
+```
 Personal firmware used by a TEF6687 module with a 32KB microcontroller.
 
 To fit the firmware into 32KB, it contains these:
@@ -26,8 +38,9 @@ It doesn't contain these:
 
 Miscellaneous changes:
 
-* `controlSensitivity` & `lowLevelSensitivity` reduced from `100%` to `80%` - affects auto bandwidth, which now stays wider on weak signals
-* `ConfigSeek.hpp` added, with seek thresholds
+* controlSensitivity & lowLevelSensitivity reduced from `100%` to `80%` - affects auto bandwidth, which now stays wider on weak signals
+* ConfigSeek.hpp added, with seek thresholds
+```
 
 Links:
 
